@@ -2,12 +2,6 @@
 
 A mobile-friendly static web app for splitting food bills.
 
-## Run locally
-Open `index.html` in a modern browser. Internet access is needed for the Google Fonts and Tesseract.js CDN used for receipt OCR. Manual item entry and splitting logic are local.
-
-## Publish so friends can use it
-Upload `index.html` to any static hosting provider, such as GitHub Pages, Netlify, or Cloudflare Pages. Share the public URL. No app installation is needed.
-
 ## Features
 - Add people and choose currency.
 - Add items manually and mark each as personal or shared.
